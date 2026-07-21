@@ -17,3 +17,4 @@ cpp05/ex03/intern
 .vscode/
 *.swp
 .DS_Store
+.gitignore
