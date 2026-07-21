@@ -1,0 +1,19 @@
+# Build artifacts
+*.o
+*.out
+*.gch
+*.dSYM/
+
+# Binaries produced by the exercise Makefiles
+cpp05/ex00/Bureaucrat
+cpp05/ex01/form
+cpp05/ex02/forms
+cpp05/ex03/intern
+
+# Files generated at runtime by the exercises
+*_shrubbery
+
+# Editor / OS junk
+.vscode/
+*.swp
+.DS_Store
